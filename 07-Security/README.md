@@ -580,7 +580,7 @@ Default Key Policy:
 
 ## Additional Resources
 
-- [AWS Security Best Practices](https://aws.amazon.com/security/best-practices/)
+- [AWS Security Best Practices](https://aws.amazon.com/architecture/security-identity-compliance/)
 - [AWS KMS Documentation](https://docs.aws.amazon.com/kms/)
 - [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/)
 - [GuardDuty User Guide](https://docs.aws.amazon.com/guardduty/)

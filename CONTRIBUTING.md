@@ -6,12 +6,12 @@ This guide helps thousands of people prepare for their AWS certification. Your c
 
 ## 📋 Table of Contents
 
-- [Code of Conduct](#code-of-conduct)
-- [How Can I Contribute?](#how-can-i-contribute)
-- [Contribution Guidelines](#contribution-guidelines)
-- [Style Guide](#style-guide)
-- [Commit Message Guidelines](#commit-message-guidelines)
-- [Review Process](#review-process)
+- [Code of Conduct](#-code-of-conduct)
+- [How Can I Contribute?](#-how-can-i-contribute)
+- [Contribution Guidelines](#-contribution-guidelines)
+- [Style Guide](#-style-guide)
+- [Commit Message Guidelines](#-commit-message-guidelines)
+- [Review Process](#-review-process)
 
 ---
 
@@ -159,7 +159,7 @@ Interested in translating this guide to other languages? [Let us know](../../dis
    ```
 
 5. **Make your changes**
-   - Follow the [Style Guide](#style-guide)
+   - Follow the [Style Guide](#-style-guide)
    - Test your changes
    - Ensure formatting is consistent
 

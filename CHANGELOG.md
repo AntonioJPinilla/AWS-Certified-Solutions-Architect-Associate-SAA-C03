@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   plan, exam tips and official AWS resources. Includes a review note about the English
   README's outdated "five pillars" reference for the AWS Well-Architected Framework
   (it has six pillars since Sustainability was added). The module status table and index
-  now link to the Module 13 Spanish translations.
+  now link to the Module 13 and Module 14 Spanish translations.
 - **`01-AWS-Fundamentals/README.es.md`** - Spanish translation of the AWS Fundamentals
   module, using the terminology of the official SAA-C03 exam guide.
 - **`01-AWS-Fundamentals/FAST-LEARN.es.md`** - Spanish translation of the Fast-Learn
@@ -314,6 +314,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   ~6x saving if execution duration does not increase) and question 20 (Spot Instances do
   not guarantee performance by themselves; the answer assumes an On-Demand baseline plus
   Spot capacity).
+- **`14-Practice/README.es.md`** - Spanish translation of the Practice & Exam Prep
+  module guide: exam format, domain weights, folder index, recommended workflow,
+  elimination strategy and deeper-review links. The Spanish index links to the
+  translated study files and keeps the English targets for exam-review pages that
+  have no Spanish version. The root Spanish status table and index now link to all
+  eight Module 14 files.
+- **`14-Practice/ULTRA-FAST-LEARN.es.md`** - Spanish translation of the Ultra-Fast
+  exam cheat sheet: format, domains, top 20 services, scenarios, mnemonics, decision
+  trees, key numbers and exam-day tips. Includes review notes on RDS automated backup
+  retention (the file says 1-35 days; the configurable range is 0-35) and on io2
+  256K IOPS being the io2 Block Express maximum.
+- **`14-Practice/FAST-LEARN.es.md`** - Spanish translation of the Fast-Learn exam
+  strategies: question-type tactics, elimination method, decision trees, study plan,
+  must-memorize facts, service limits and final checklists. All 20 fenced examples
+  keep the same line counts and structure. Includes a review note that the RDS read
+  replica limit is engine-dependent, not universally 5.
+- **`14-Practice/FLASHCARDS.es.md`** - Spanish translation of the 27 flashcards on
+  Auto Scaling, storage, networking, databases, containers, analytics, monitoring,
+  migration and best practices. Includes a review note on the RDS "requires
+  versioning" question, whose answer does not match RDS behaviour.
+- **`14-Practice/PRACTICE-QUESTIONS.es.md`** - Spanish translation of the 15 practice
+  questions, with 63 answer options, 15 explanations and 20 correct-answer markers.
+- **`14-Practice/SERVICE-QUESTION-MAPPING.es.md`** - Spanish translation of the draft
+  service-to-question mapping. All 46 service entries and module paths are preserved.
+- **`14-Practice/STUDY-NOTES.es.md`** - Spanish translation of the consolidated study
+  notes: key concepts, service-specific notes, common mistakes, best practices and
+  translated table-of-contents anchors.
+- **`14-Practice/TEST-RESULTS-TRACKER.es.md`** - Spanish translation of the three-attempt
+  results tracker: domain tables, 111 checklist items, weak-area summary, action plan
+  and resource list, with placeholders and thresholds unchanged.
 - **FLASHCARDS.md** - Enhanced Core Services Overview section (2.1):
   - Added Security & Identity category (IAM, Cognito, Secrets Manager, KMS, WAF, Shield, GuardDuty, Macie)
   - Added Application Integration category (SQS, SNS, EventBridge, Step Functions, AppSync, MQ)

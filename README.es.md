@@ -69,8 +69,14 @@
 | Módulo 13 — Ultra-Fast (🚀) | ✅ [Español](13-Cost-Optimization/ULTRA-FAST-LEARN.es.md) · [English](13-Cost-Optimization/ULTRA-FAST-LEARN.md) |
 | Módulo 13 — Fast-Learn (⚡) | ✅ [Español](13-Cost-Optimization/FAST-LEARN.es.md) · [English](13-Cost-Optimization/FAST-LEARN.md) |
 | Módulo 13 — Preguntas de práctica (❓) | ✅ [Español](13-Cost-Optimization/PRACTICE-QUESTIONS.es.md) · [English](13-Cost-Optimization/PRACTICE-QUESTIONS.md) |
-| Módulo 14 — Práctica y preparación del examen (guía completa) | ⏳ Contenido en inglés; traducción pendiente |
-| Materiales de estudio rápido del Módulo 14 | ⏳ Contenido en inglés |
+| Módulo 14 — Práctica y preparación del examen (guía completa) | ✅ [Español](14-Practice/README.es.md) · [English](14-Practice/README.md) |
+| Módulo 14 — Ultra-Fast (🚀) | ✅ [Español](14-Practice/ULTRA-FAST-LEARN.es.md) · [English](14-Practice/ULTRA-FAST-LEARN.md) |
+| Módulo 14 — Fast-Learn (⚡) | ✅ [Español](14-Practice/FAST-LEARN.es.md) · [English](14-Practice/FAST-LEARN.md) |
+| Módulo 14 — Preguntas de práctica (❓) | ✅ [Español](14-Practice/PRACTICE-QUESTIONS.es.md) · [English](14-Practice/PRACTICE-QUESTIONS.md) |
+| Módulo 14 — Flashcards (🃏) | ✅ [Español](14-Practice/FLASHCARDS.es.md) · [English](14-Practice/FLASHCARDS.md) |
+| Módulo 14 — Notas de estudio (📝) | ✅ [Español](14-Practice/STUDY-NOTES.es.md) · [English](14-Practice/STUDY-NOTES.md) |
+| Módulo 14 — Asignación servicio-pregunta (🗂️) | ✅ [Español](14-Practice/SERVICE-QUESTION-MAPPING.es.md) · [English](14-Practice/SERVICE-QUESTION-MAPPING.md) |
+| Módulo 14 — Seguimiento de resultados (📈) | ✅ [Español](14-Practice/TEST-RESULTS-TRACKER.es.md) · [English](14-Practice/TEST-RESULTS-TRACKER.md) |
 
 > La tabla de módulos indica con 🇪🇸/🇬🇧 el idioma de cada material; cuando solo aparece un icono, el material sigue en inglés por ahora.
 
@@ -130,9 +136,9 @@ Esta guía reúne todo lo necesario para preparar el examen SAA-C03:
 | 11 | [Analítica](11-Analytics/README.es.md) | Amazon Athena, AWS Glue, Amazon EMR, Amazon Kinesis, Amazon QuickSight, AWS Lake Formation, Amazon MSK y AWS Data Exchange. | [🇬🇧 EN](11-Analytics/README.md) · [🚀 ES](11-Analytics/ULTRA-FAST-LEARN.es.md) · [🚀 EN](11-Analytics/ULTRA-FAST-LEARN.md) · [⚡ ES](11-Analytics/FAST-LEARN.es.md) · [⚡ EN](11-Analytics/FAST-LEARN.md) · [📊](11-Analytics/DIAGRAMS.md) · [❓ ES](11-Analytics/PRACTICE-QUESTIONS.es.md) · [❓ EN](11-Analytics/PRACTICE-QUESTIONS.md) · [🧠 ES](11-Analytics/AWS-ML-SERVICES-NOTES.es.md) |
 | 12 | [Patrones de arquitectura](12-Architecture-Patterns/README.es.md) | Alta disponibilidad, desacoplamiento, microservicios y patrones de diseño en AWS. | [🇬🇧 EN](12-Architecture-Patterns/README.md) · [🚀 ES](12-Architecture-Patterns/ULTRA-FAST-LEARN.es.md) · [🚀 EN](12-Architecture-Patterns/ULTRA-FAST-LEARN.md) · [⚡ ES](12-Architecture-Patterns/FAST-LEARN.es.md) · [⚡ EN](12-Architecture-Patterns/FAST-LEARN.md) · [📊](12-Architecture-Patterns/DIAGRAMS.md) · [❓ ES](12-Architecture-Patterns/PRACTICE-QUESTIONS.es.md) · [❓ EN](12-Architecture-Patterns/PRACTICE-QUESTIONS.md) |
 | 13 | [Optimización de costes](13-Cost-Optimization/README.es.md) | Modelos de precios, herramientas de gestión de costes y estrategias para reducir el gasto en AWS. | [🇬🇧 EN](13-Cost-Optimization/README.md) · [🚀 ES](13-Cost-Optimization/ULTRA-FAST-LEARN.es.md) · [🚀 EN](13-Cost-Optimization/ULTRA-FAST-LEARN.md) · [⚡ ES](13-Cost-Optimization/FAST-LEARN.es.md) · [⚡ EN](13-Cost-Optimization/FAST-LEARN.md) · [📊](13-Cost-Optimization/DIAGRAMS.md) · [❓ ES](13-Cost-Optimization/PRACTICE-QUESTIONS.es.md) · [❓ EN](13-Cost-Optimization/PRACTICE-QUESTIONS.md) |
-| 14 | [Práctica y preparación del examen](14-Practice/README.md) | Preguntas de práctica, simulacros, flashcards, notas de estudio y repaso final. | [🚀](14-Practice/ULTRA-FAST-LEARN.md) · [⚡](14-Practice/FAST-LEARN.md) · [❓](14-Practice/PRACTICE-QUESTIONS.md) |
+| 14 | [Práctica y preparación del examen](14-Practice/README.es.md) | Preguntas de práctica, simulacros, flashcards, notas de estudio y repaso final. | [🇬🇧 EN](14-Practice/README.md) · [🚀 ES](14-Practice/ULTRA-FAST-LEARN.es.md) · [🚀 EN](14-Practice/ULTRA-FAST-LEARN.md) · [⚡ ES](14-Practice/FAST-LEARN.es.md) · [⚡ EN](14-Practice/FAST-LEARN.md) · [❓ ES](14-Practice/PRACTICE-QUESTIONS.es.md) · [❓ EN](14-Practice/PRACTICE-QUESTIONS.md) · [🃏 ES](14-Practice/FLASHCARDS.es.md) · [📝 ES](14-Practice/STUDY-NOTES.es.md) · [🗂️ ES](14-Practice/SERVICE-QUESTION-MAPPING.es.md) · [📈 ES](14-Practice/TEST-RESULTS-TRACKER.es.md) |
 
-**Leyenda:** 🇪🇸/🇬🇧 = idioma del material · 🚀 = resumen ultra-rápido (15 min) · ⚡ = versión rápida (60 min) · 📊 = diagramas · ❓ = preguntas de práctica.
+**Leyenda:** 🇪🇸/🇬🇧 = idioma del material · 🚀 = resumen ultra-rápido (15 min) · ⚡ = versión rápida (60 min) · 📊 = diagramas · ❓ = preguntas de práctica · 🃏 = flashcards · 📝 = notas de estudio · 🗂️ = asignación servicio-pregunta · 📈 = seguimiento de resultados.
 
 ---
 

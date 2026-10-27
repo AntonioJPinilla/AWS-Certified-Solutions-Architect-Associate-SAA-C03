@@ -563,7 +563,7 @@ AWS ofrece una amplia gama de servicios de bases de datos para distintos casos d
 ## Recursos adicionales
 
 - [Documentación de Amazon RDS](https://docs.aws.amazon.com/rds/)
-- [Documentación de Amazon Aurora](https://docs.aws.amazon.com/aurora/)
+- [Documentación de Amazon Aurora](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/)
 - [Documentación de Amazon DynamoDB](https://docs.aws.amazon.com/dynamodb/)
 - [Documentación de Amazon ElastiCache](https://docs.aws.amazon.com/elasticache/)
 - [Guía de comparación de bases de datos](https://aws.amazon.com/products/databases/)
